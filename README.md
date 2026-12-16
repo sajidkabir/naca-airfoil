@@ -1,4 +1,5 @@
 # naca-airfoil
+> Try it in your browser: [sajidkabir.com/naca-airfoil](https://sajidkabir.com/naca-airfoil) · Install: `pip install naca-airfoil`
 
 [![CI](https://github.com/sajidkabir/naca-airfoil/actions/workflows/ci.yml/badge.svg)](https://github.com/sajidkabir/naca-airfoil/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
